@@ -1,0 +1,44 @@
+.career-stats {
+  padding: 50px;
+  background-color: #111;
+}
+
+.stats-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.stat-line {
+  font-size: 3rem; /* big text */
+  color: #aaa; /* dim grey initially */
+  margin: 25px 0;
+  opacity: 0.6;
+  transition: all 0.4s ease;
+  cursor: pointer;
+}
+
+/* Numbers highlighted in orange */
+.highlight-number {
+  color: orange;
+  font-weight: bold;
+}
+
+/* AOS scroll animation */
+[data-aos].aos-animate {
+  opacity: 1;
+  color: #fff; /* highlight non-number text on scroll */
+  transform: scale(1.1);
+}
+
+/* Highlight only hovered line */
+.stat-line.highlight {
+  color: #fff; /* non-number part white */
+  transform: scale(1.15);
+  opacity: 1;
+}
+
+/* Ensure numbers remain orange on hover */
+.stat-line.highlight .highlight-number {
+  color: orange;
+}
