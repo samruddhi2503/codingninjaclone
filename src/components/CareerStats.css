@@ -52,7 +52,7 @@
   color: #fff;
   background: linear-gradient(90deg, #ff7a18, #ffb347);
   border: none;
-  border-radius: 10px;
+  border-radius: 11px;
   cursor: pointer;
   transition: all 0.3s ease;
 }
