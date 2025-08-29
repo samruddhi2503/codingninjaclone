@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why Us - Coding Ninjas</title>
+  <!-- FontAwesome for icons -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #fff;
+    }
+
+    .whyus-section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    /* UPDATED HEADING */
+    .whyus-heading {
+      font-size: 4rem;
+      font-weight: 500; /* not bold */
+      margin-bottom: 40px;
+
+      background: linear-gradient(
+        to bottom,
+        #ffd9b3 40%,  /* light orange in middle */
+        #ffffff 60%   /* white below */
+      );
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+
+      text-shadow: 0 0 1px rgba(255,255,255,0.5); /* very thin outline */
+    }
+
+    .whyus-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .whyus-video-box {
+      width: 80%;
+      max-width: 600px;
+      height: 340px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    .video-desc {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      color: #ddd;
+    }
+
+    .whyus-points {
+      margin-top: 40px;
+      display: flex;
+      gap: 40px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .point {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 1.2rem;
+    }
+
+    .icon {
+      font-size: 2.5rem;
+      color: #ff6600;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <section class="whyus-section">
+    <h1 class="whyus-heading">WHY US</h1>
+    
+    <div class="whyus-container">
+      <!-- Video Box -->
+      <div class="whyus-video-box">
+        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/QX8ozj4cZVY?start=10&end=40" 
+          title="Ankush Singla Intro" frameborder="0" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen></iframe>
+      </div>
+      <div class="video-desc">
+        <strong>Ankush Singla</strong><br>
+        Co-Founder of Coding Ninjas | Mentor
+      </div>
+
+      <!-- Points Section -->
+      <div class="whyus-points">
+        <div class="point">
+          <i class="fas fa-user-graduate icon"></i>
+          <span>1:1 Doubt Support</span>
+        </div>
+        <div class="point">
+          <i class="fas fa-chalkboard-teacher icon"></i>
+          <span>Top-notch Faculty</span>
+        </div>
+        <div class="point">
+          <i class="fas fa-laptop-code icon"></i>
+          <span>Industry-Oriented Curriculum</span>
+        </div>
+      </div>
+    </div>
+    <!-- Comparison Table -->
+<div class="comparison-section">
+  <h2 class="comparison-heading">The Coding Ninjas Advantage</h2>
+  <table class="comparison-table">
+    <thead>
+      <tr>
+        <th></th>
+        <th>Coding Ninjas</th>
+        <th>Others</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Structured + problem solving based</td>
+        <td>✔</td>
+        <td>✘</td>
+      </tr>
+      <tr>
+        <td>Fastest 1:1 doubt support</td>
+        <td>✔</td>
+        <td>✘</td>
+      </tr>
+      <tr>
+        <td>Integrated prep platform</td>
+        <td>✔</td>
+        <td>✘</td>
+      </tr>
+      <tr>
+        <td>Profiles highlighted on Naukri</td>
+        <td>✔</td>
+        <td>✘</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- Bars -->
+  <div class="bars">
+    <div class="bar codingninjas">
+      <span class="label">Coding Ninjas</span>
+      <div class="progress"></div>
+    </div>
+    <div class="bar others">
+      <span class="label">Others</span>
+      <div class="progress"></div>
+    </div>
+  </div>
+</div>
+
+  </section>
+</body>
+</html>

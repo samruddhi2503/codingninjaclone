@@ -42,3 +42,64 @@
 .stat-line.highlight .highlight-number {
   color: orange;
 }
+
+/* Explore Offerings Button */
+.explore-btn {
+  margin-top: 50px;
+  padding: 14px 28px;
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
+  background: linear-gradient(90deg, #ff7a18, #ffb347);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* make it behave like a link */
+.explore-btn a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.explore-btn:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+
+/* Offerings cards section */
+.offerings-cards {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  scroll-margin-top: 100px; /* spacing after scroll */
+}
+
+.offering-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+}
+
+.offering-card:hover {
+  border-color: orange;
+  background-color: #222;
+}
+
+.offering-icon {
+  font-size: 1.8rem;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+

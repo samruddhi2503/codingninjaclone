@@ -68,7 +68,10 @@ const offeringsData = [
 
 const Offerings = () => {
   return (
-    <div className="relative bg-white py-20 px-10">
+    <div
+      id="offerings"
+      className="relative bg-white py-20 px-10 scroll-mt-20" // scroll-mt ensures padding after scroll
+    >
       <h2 className="text-5xl font-bold text-gray-200 text-center mb-20">
         OUR OFFERINGS
       </h2>
@@ -77,7 +80,7 @@ const Offerings = () => {
         {/* Vertical Line */}
         <div className="absolute left-8 top-0 bottom-0 w-1 bg-gray-300"></div>
 
-        {offeringsData.map((section, index) => (
+        {offeringsData.map((section) => (
           <div key={section.id} className="flex items-start mb-20 relative">
             {/* Timeline Node */}
             <div className="w-6 h-6 rounded-full bg-orange-500 relative z-10 mt-2"></div>
